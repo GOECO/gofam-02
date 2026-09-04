@@ -1,0 +1,9 @@
+@layer base {
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f8faf9;
+    color: #1a2e21;
+    -webkit-font-smoothing: antialiased;
+  }
+}

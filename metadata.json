@@ -1,0 +1,11 @@
+{
+  "name": "Copy of GOFAM - Smart Agriculture 2",
+  "description": "A smart agriculture assistant for monitoring crops, sensor data, and AI-powered plant health diagnosis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
